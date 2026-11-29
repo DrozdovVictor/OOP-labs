@@ -215,7 +215,7 @@ void initDemoData() {
     umultisetById.insert(makeBug(3));
 }
 
-//  МЕНЮ: map-like (map, unordered_map, multimap, unordered_multimap)
+// МЕНЮ: map-like (map, unordered_map, multimap, unordered_multimap)
 // уникальные ключи (map / unordered_map), ключ = int (id)
 template<typename MapType>
 void menuUniqueMap(MapType& m, const char* name, bool isUnordered) {

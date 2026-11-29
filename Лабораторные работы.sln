@@ -29,6 +29,8 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Лаба 3", "Лаба 3\Л
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Лаба 4", "Лаба 4\Лаба 4.vcxproj", "{01BCCAA9-9446-4A24-BF1C-5321A3221E48}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Лаба 6", "Лаба 6\Лаба 6.vcxproj", "{350175FD-684E-4A89-BE6D-28615B95580E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
@@ -141,6 +143,14 @@ Global
 		{01BCCAA9-9446-4A24-BF1C-5321A3221E48}.Release|x64.Build.0 = Release|x64
 		{01BCCAA9-9446-4A24-BF1C-5321A3221E48}.Release|x86.ActiveCfg = Release|Win32
 		{01BCCAA9-9446-4A24-BF1C-5321A3221E48}.Release|x86.Build.0 = Release|Win32
+		{350175FD-684E-4A89-BE6D-28615B95580E}.Debug|x64.ActiveCfg = Debug|x64
+		{350175FD-684E-4A89-BE6D-28615B95580E}.Debug|x64.Build.0 = Debug|x64
+		{350175FD-684E-4A89-BE6D-28615B95580E}.Debug|x86.ActiveCfg = Debug|Win32
+		{350175FD-684E-4A89-BE6D-28615B95580E}.Debug|x86.Build.0 = Debug|Win32
+		{350175FD-684E-4A89-BE6D-28615B95580E}.Release|x64.ActiveCfg = Release|x64
+		{350175FD-684E-4A89-BE6D-28615B95580E}.Release|x64.Build.0 = Release|x64
+		{350175FD-684E-4A89-BE6D-28615B95580E}.Release|x86.ActiveCfg = Release|Win32
+		{350175FD-684E-4A89-BE6D-28615B95580E}.Release|x86.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
